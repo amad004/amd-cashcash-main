@@ -19,12 +19,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $employe = $stmt->fetch();
 
         // Vérification du mot de passe avec password_verify
-        if ($employe && password_verify($password, $employe['mot_de_passe'])) {
+        $db_password = $employe['MotDePasse'] ?? $employe['mot_de_passe'] ?? '';
+        
+        if ($employe && password_verify($password, $db_password)) {
             // Connexion réussie, création des variables de session
-            $_SESSION['employe_id'] = $employe['matricule'];
-            $_SESSION['employe_nom'] = $employe['nom_employe'];
-            $_SESSION['employe_prenom'] = $employe['prenom_employe'];
-            $_SESSION['employe_role'] = $employe['role'];
+            $_SESSION['employe_id'] = $employe['Matricule'] ?? $employe['matricule'];
+            $_SESSION['employe_nom'] = $employe['NomEmploye'] ?? $employe['nom_employe'];
+            $_SESSION['employe_prenom'] = $employe['PrenomEmploye'] ?? $employe['prenom_employe'];
+            $_SESSION['employe_role'] = $employe['Role'] ?? $employe['role'];
 
             // Redirection vers le tableau de bord
             header("Location: dashboard.php");

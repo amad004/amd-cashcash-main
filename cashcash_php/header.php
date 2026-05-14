@@ -104,13 +104,13 @@
         
         <a href="dashboard.php" class="nav-link">Tableau de bord</a>
         
-        <?php if (isset($_SESSION['employe_role']) && $_SESSION['employe_role'] === 'technicien'): ?>
+        <?php if (isset($_SESSION['employe_role']) && strtolower($_SESSION['employe_role']) === 'technicien'): ?>
             <div style="padding: 15px 20px 5px; font-size: 12px; text-transform: uppercase; color: #9ca3af; font-weight: 700;">Menu Technicien</div>
             <a href="rechercher_client.php" class="nav-link">Rechercher un client</a>
             <a href="liste_interventions.php" class="nav-link">Mes interventions</a>
         <?php endif; ?>
 
-        <?php if (isset($_SESSION['employe_role']) && in_array($_SESSION['employe_role'], ['assistant', 'responsable'])): ?>
+        <?php if (isset($_SESSION['employe_role']) && strtolower($_SESSION['employe_role']) === 'gestionnaire'): ?>
             <div style="padding: 15px 20px 5px; font-size: 12px; text-transform: uppercase; color: #9ca3af; font-weight: 700;">Menu Gestionnaire</div>
             <a href="gestion_techniciens.php" class="nav-link">Gestion des techniciens</a>
             <a href="assigner_intervention.php" class="nav-link">Assigner une intervention</a>

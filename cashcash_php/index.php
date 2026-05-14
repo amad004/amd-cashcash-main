@@ -4,6 +4,7 @@ require_once 'db.php';
 ?>
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,6 +15,7 @@ require_once 'db.php';
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- Header -->
@@ -30,7 +32,8 @@ require_once 'db.php';
     <section class="hero">
         <div class="container hero-container">
             <h1>Gestion des<br>interventions simplifiée</h1>
-            <p>CashCash centralise la gestion de vos interventions, clients et équipements. Optimisez votre flux de travail et gagnez en efficacité.</p>
+            <p>CashCash centralise la gestion de vos interventions, clients et équipements. Optimisez votre flux de
+                travail et gagnez en efficacité.</p>
             <div class="hero-buttons">
                 <a href="login.php" class="btn btn-primary">Espace Technicien</a>
                 <a href="login.php" class="btn btn-secondary">Espace Gestionnaire</a>
@@ -88,7 +91,8 @@ require_once 'db.php';
     <section class="cta">
         <div class="container cta-container">
             <h2>Prêt à optimiser votre gestion ?</h2>
-            <p>Rejoignez des dizaines d'entreprises qui utilisent déjà CashCash pour simplifier leur gestion d'interventions.</p>
+            <p>Rejoignez des dizaines d'entreprises qui utilisent déjà CashCash pour simplifier leur gestion
+                d'interventions.</p>
             <div class="cta-buttons">
                 <a href="#" class="btn btn-white">Créer un compte</a>
                 <a href="#" class="btn btn-primary">Nous contacter</a>
@@ -111,4 +115,5 @@ require_once 'db.php';
     </footer>
 
 </body>
+
 </html>

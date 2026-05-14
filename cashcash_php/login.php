@@ -9,6 +9,7 @@ if (isset($_SESSION['employe_id'])) {
 ?>
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,6 +24,7 @@ if (isset($_SESSION['employe_id'])) {
             justify-content: center;
             background-color: var(--bg-light);
         }
+
         .login-box {
             background-color: var(--white);
             padding: 40px;
@@ -31,19 +33,23 @@ if (isset($_SESSION['employe_id'])) {
             width: 100%;
             max-width: 400px;
         }
+
         .login-header {
             text-align: center;
             margin-bottom: 30px;
         }
+
         .form-group {
             margin-bottom: 20px;
         }
+
         .form-group label {
             display: block;
             margin-bottom: 8px;
             font-weight: 500;
             color: var(--text-color);
         }
+
         .form-control {
             width: 100%;
             padding: 12px;
@@ -52,15 +58,19 @@ if (isset($_SESSION['employe_id'])) {
             font-family: inherit;
             font-size: 15px;
         }
+
         .form-control:focus {
             outline: none;
             border-color: var(--primary-color);
         }
+
         .btn-block {
             width: 100%;
         }
+
         .error-message {
-            color: #dc2626; /* Rouge d'erreur */
+            color: #dc2626;
+            /* Rouge d'erreur */
             background-color: #fee2e2;
             padding: 10px;
             border-radius: 6px;
@@ -70,6 +80,7 @@ if (isset($_SESSION['employe_id'])) {
         }
     </style>
 </head>
+
 <body>
 
     <div class="login-container">
@@ -92,17 +103,19 @@ if (isset($_SESSION['employe_id'])) {
             <form action="auth.php" method="POST">
                 <div class="form-group">
                     <label for="matricule">Matricule Employé</label>
-                    <input type="number" id="matricule" name="matricule" class="form-control" required placeholder="Ex: 1">
+                    <input type="number" id="matricule" name="matricule" class="form-control" required
+                        placeholder="Ex: 1">
                 </div>
-                
+
                 <div class="form-group">
                     <label for="password">Mot de passe</label>
-                    <input type="password" id="password" name="password" class="form-control" required placeholder="Votre mot de passe">
+                    <input type="password" id="password" name="password" class="form-control" required
+                        placeholder="Votre mot de passe">
                 </div>
 
                 <button type="submit" class="btn btn-primary btn-block">Se connecter</button>
             </form>
-            
+
             <div style="text-align: center; margin-top: 20px;">
                 <a href="index.php" style="color: var(--primary-color); font-size: 14px;">Retour à l'accueil</a>
             </div>
@@ -110,4 +123,5 @@ if (isset($_SESSION['employe_id'])) {
     </div>
 
 </body>
+
 </html>

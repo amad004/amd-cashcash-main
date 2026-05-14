@@ -17,7 +17,7 @@ include 'header.php';
     <span class="badge badge-success" style="margin-top: 15px; display: inline-block;">Rôle : <?php echo htmlspecialchars($_SESSION['employe_role']); ?></span>
 </div>
 
-<?php if ($_SESSION['employe_role'] === 'technicien'): ?>
+<?php if (strtolower($_SESSION['employe_role']) === 'technicien'): ?>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
         <div class="card">
             <h3>Rechercher un client</h3>
